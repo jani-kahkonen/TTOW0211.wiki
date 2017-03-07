@@ -1,6 +1,6 @@
 # Game Developers Journal
 
-Assignment PCA1
+## Assignment PCA1
 
 1. Game development experience:
 
@@ -10,11 +10,11 @@ I have a little experience in game development. (C/C++ and OpenGL)
 
 Programmer.
 
-Assignment PCA4
+## Assignment PCA4
 
 1. Game ideas.
 
-- Third-person role-playing.
-- First-person role-playing.
-- First-person shooter. (survival)
-- Third-person strategy. (survival)
+* Third-person role-playing.
+* First-person role-playing.
+* First-person shooter. (survival)
+* Third-person strategy. (survival)
