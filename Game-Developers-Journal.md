@@ -21,6 +21,5 @@ Programmer.
 
 ### Mind maps:
 
-[Image_01](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
-
-[Image_02](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
+* [Map_01](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
+* [Map_02](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
