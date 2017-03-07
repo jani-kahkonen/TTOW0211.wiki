@@ -19,6 +19,8 @@ Programmer.
 * First-person shooter. (survival)
 * Third-person strategy. (survival)
 
-![image](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
+### Mind maps:
 
-![image](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
+[Image_01](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
+
+[Image_02](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
