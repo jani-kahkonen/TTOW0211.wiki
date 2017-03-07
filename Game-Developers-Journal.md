@@ -12,7 +12,7 @@ Programmer.
 
 ## Assignment PCA4
 
-Game ideas.
+Game ideas:
 
 * Third-person role-playing.
 * First-person role-playing.
