@@ -19,6 +19,6 @@ Programmer.
 * First-person shooter. (survival)
 * Third-person strategy. (survival)
 
-![](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
+![image](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
 
-![](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
+![image](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
