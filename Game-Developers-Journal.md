@@ -3,7 +3,9 @@
 ## Table of contents
 
 1. Assignments
+
 1.1 Assignment PCA1
+
 1.2 Assignment PCA4
 2. Lectures
 2.1 Lecture Game project experiences
