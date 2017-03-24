@@ -3,7 +3,15 @@
 ## Table of contents
 
 1. Assignments
+1.1 Assignment PCA1
+1.2 Assignment PCA4
 2. Lectures
+2.1 Lecture Game project experiences
+2.2 Lecture Manuscripting, synopsis
+2.3 Lecture Game Design & Post-mortem Analysis
+2.4 Lecture Game Design Theory
+2.5 Lecture Game Graphics
+2.6 Lecture Game Graphics
 
 ## 1. Assignments
 
