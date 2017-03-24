@@ -2,8 +2,8 @@
 
 ## Table of contents
 
-* Assignments
-* * Assignment PCA1
+1. Assignments
+   2. Assignment PCA1
 
 1.2 Assignment PCA4
 2. Lectures
