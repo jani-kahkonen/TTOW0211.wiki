@@ -106,9 +106,8 @@ Result: -52400e
 ### Lecture commercial game production
 
 Lecture: Commercial game production
-Lecturer: Mikko Tyni
 
-Life cycle of a game project
+Lecturer: Mikko Tyni
 
 Concept
 
@@ -121,22 +120,24 @@ Game concept should have at least the following information:
 * Core loops (repetitive parts of gameplay)
 * Session & play-through time
 
-Pre-production:
+Pre-production
 
 Research, inspiration, benchmark, analysis
 Documentation
 Pipelines, architecture
 Standards, conventions, tests
 		
-Production:
+Production
 
 Production is divided to milestones:
-	Milestones provide leverage and allow progress tracking
-	Milestones are greenlighted and upon approval, developer receives MS payment
+
+* Milestones provide leverage and allow progress tracking.
+* Milestones are greenlighted and upon approval, developer receives MS payment.
 
 Vertical Slice (= 10-15 minutes demo of "final game"):
-	Pros: Enables early marketing and press coverage as game appears "complete"
-	Cons: To achieve VS target, in many cases throw-away code and assets need to be made and it easily sidetracks priorities on project level.
+
+* Pros: Enables early marketing and press coverage as game appears "complete"
+* Cons: To achieve VS target, in many cases throw-away code and assets need to be made and it easily sidetracks priorities on project level.
 
 Production ends in Beta.
 
@@ -155,11 +156,17 @@ Lecture: Game Graphics
 Lecturer: Mikko Tyni
 
 Objects: consist of polygons/faces that in turn are divided into triangles, edges and vertices.
+
 Textures: objects can have different materials that are either procedural or bitmaps.
+
 Mesh: collection of polygons.
+
 Tiling: texture is repeated multiple times on 3D surface.
+
 Pivot: point around which the movement and rotation of the model takes place.
+
 Polygon count: number of triangles on the object.
+
 Level of detail: more low-detail versions of the object can be used when it's seen further away.
 
 Modeling techniques
@@ -204,19 +211,19 @@ Publisher is not needed, but provides marketing muscle.
 
 Free to play
 
-Leading business model in gaming.
-Over 90% of all mobile games revenue in 2016.
-Minimal barrier of entry for the user.
+* Leading business model in gaming.
+* Over 90% of all mobile games revenue in 2016.
+* Minimal barrier of entry for the user.
 
 Development of free to play game
 
-Minimum Viable Product.
-Game should be released to market as fast as actual production is just a portion of its life span.
+* Minimum Viable Product.
+* Game should be released to market as fast as actual production is just a portion of its life span.
 
 Soft launch
 
-Game is released for test markets.
-Purpose of the Soft Launch is to gather data.
+* Game is released for test markets.
+* Purpose of the Soft Launch is to gather data.
 
 Hard launch
 
@@ -239,22 +246,21 @@ Modern mobile game development has its roots in Agile/Lean driven thinking. Idea
 
 Marketing
 
-Mobile game marketing is centered on User Acquisition.
-Paid installs help provide initial chart boost.
+* Mobile game marketing is centered on User Acquisition.
+* Paid installs help provide initial chart boost.
 
 Mobile game Art
 
 Challenges
 
-Variety of devies.
-Optimazation.
-Localization friendly design.
+* Variety of devies.
+* Optimazation.
+* Localization friendly design.
 
 UI/UX design
 
-UI: looks.
-
-UX: functionality.
+* UI: looks.
+* UX: functionality.
 
 2D art
 
@@ -262,23 +268,19 @@ Usually high-res raster images based on vector art.
 	
 3D art
 
-Multi-channel texturing is costy.
-
-Texture memory optimization.
-
-Alphas should be avoided.
-
-Polygon resolution practically has no hard limits. Hero assets usually 5k-10k triangles.
+* Multi-channel texturing is costy.
+* Texture memory optimization.
+* Alphas should be avoided.
+* Polygon resolution practically has no hard limits. Hero assets usually 5k-10k triangles.
 
 Free to play 101
 
-Game is provided as a service.
-
-Players expect game to provide fresh content and genuine progression.
+* Game is provided as a service.
+* Players expect game to provide fresh content and genuine progression.
 
 Core loop
 
-Should always be free
+* Should always be free
 
 Retention
 
