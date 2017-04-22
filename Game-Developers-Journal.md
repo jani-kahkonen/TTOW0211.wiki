@@ -79,6 +79,10 @@ How to make a good game
 * Proper core loop.
 * Polished features.
 
+
+***
+
+
 Post-mortem
 
 * Was the game a hit?
@@ -86,6 +90,10 @@ Post-mortem
 * What is especially bad in this game?
 * How does it differentiate from other games?
 * What should they have done differently?
+
+
+***
+
 
 Gunnheim:
 
@@ -95,6 +103,10 @@ Sales: 12000e
 
 Result: -112200e
 
+
+***
+
+
 Hypersensitive bob:
 
 Costs: 55200e
@@ -102,6 +114,10 @@ Costs: 55200e
 Sales: 2800e
 
 Result: -52400e
+
+
+***
+
 
 ### Lecture commercial game production
 
