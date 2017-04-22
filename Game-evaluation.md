@@ -26,3 +26,15 @@ Game mechanics:
 * sell in-game objects
 * expansion packs
 
+### Behaviors
+
+signing up is required.
+
+### Players
+
+Players like:
+
+* achievers
+* explorers
+* socializers
+* killers
