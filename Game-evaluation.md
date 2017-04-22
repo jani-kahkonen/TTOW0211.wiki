@@ -1,6 +1,6 @@
 # Game evaluation
 
-## A
+## A. Game
 
 Game: World of warcraft
 
@@ -9,7 +9,7 @@ Game: World of warcraft
 * game content
 * player vs player (arena)
 
-## B
+## B. Game analysis
 
 Game mechanics:
 
@@ -18,7 +18,7 @@ Game mechanics:
 * action points (rage, mana)
 * capture/eliminate (achievments)
 
-## C
+## C. Game design decisions
 
 ### Business objectives
 
