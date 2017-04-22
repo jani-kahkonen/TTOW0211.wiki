@@ -60,10 +60,10 @@ Make a game ready for releasing before establishing your company.
 Lecture: Manuscripting, synopsis
 Lecturer: Ilari Miikkulainen
 
-Story
-Characters
-Protagonist
-Antagonist
+* Story
+* Characters
+* Protagonist
+* Antagonist
 
 ### Lecture game design & post-mortem analysis
 
@@ -72,17 +72,17 @@ Lecturer: Klaus Kääriäinen
 
 How to make a good game
 
-Fanbase before release.
-Proper core loop.
-Polished features.
+* Fanbase before release.
+* Proper core loop.
+* Polished features.
 
 Post-mortem
 
-Was the game a hit?
-What made the game especially good?
-What is especially bad in this game?
-How does it differentiate from other games?
-What should they have done differently?
+* Was the game a hit?
+* What made the game especially good?
+* What is especially bad in this game?
+* How does it differentiate from other games?
+* What should they have done differently?
 
 Gunnheim:
 Costs: 124200e
@@ -105,12 +105,12 @@ Concept
 
 Game concept should have at least the following information:
 
-Title
-Platform, Genre, Audience, Market
-Business model (premium / F2P)
-Game pillars
-Core loops (repetitive parts of gameplay)
-Session & play-through time
+* Title
+* Platform, Genre, Audience, Market
+* Business model (premium / F2P)
+* Game pillars
+* Core loops (repetitive parts of gameplay)
+* Session & play-through time
 
 Pre-production:
 
@@ -124,9 +124,11 @@ Production:
 Production is divided to milestones:
 	Milestones provide leverage and allow progress tracking
 	Milestones are greenlighted and upon approval, developer receives MS payment
+
 Vertical Slice (= 10-15 minutes demo of "final game"):
 	Pros: Enables early marketing and press coverage as game appears "complete"
-	Cons: To achieve VS target, in many cases throw-away code and assets need to be made and it easily sidetracks priorities on project level
+	Cons: To achieve VS target, in many cases throw-away code and assets need to be made and it easily sidetracks priorities on project level.
+
 Production ends in Beta.
 
 Release
@@ -173,12 +175,12 @@ Rendering is the computation of the final picture where the entire 3D scene's ge
 
 Game art
 
-Concept art
-In-game art
-Animation
-UI art
-Marketing art
-Motion graphics
+* Concept art
+* In-game art
+* Animation
+* UI art
+* Marketing art
+* Motion graphics
 
 ### Lecture game Project Execution
 
@@ -207,14 +209,14 @@ Purpose of the Soft Launch is to gather data.
 
 Hard launch
 
-Release of the game to all markets.
-Localized versions for all market-relevant languages.
-Digital marketplace featuring.
-Advertising.
-Youtubers.
-Press coverage.
-Paid downloads.
-Active community.
+* Release of the game to all markets.
+* Localized versions for all market-relevant languages.
+* Digital marketplace featuring.
+* Advertising.
+* Youtubers.
+* Press coverage.
+* Paid downloads.
+* Active community.
 
 Servicing
 
