@@ -50,12 +50,228 @@ Mind maps:
 
 ### Lecture game project experiences
 
+Lecture: Game project experiences
+Lecturer: Dmitri Z
+
+Make a game ready for releasing before establishing your company.
+
 ### Lecture manuscripting, synopsis
+
+Lecture: Manuscripting, synopsis
+Lecturer: Ilari Miikkulainen
+
+Story
+Characters
+Protagonist
+Antagonist
 
 ### Lecture game design & post-mortem analysis
 
-### Lecture game design theory
+Lecture: Game Design & Post-mortem Analysis
+Lecturer: Klaus Kääriäinen
+
+How to make a good game
+
+Fanbase before release.
+Proper core loop.
+Polished features.
+
+Post-mortem
+
+Was the game a hit?
+What made the game especially good?
+What is especially bad in this game?
+How does it differentiate from other games?
+What should they have done differently?
+
+Gunnheim:
+Costs: 124200e
+Sales: 12000e
+Result: -112200e
+
+Hypersensitive bob:
+Costs: 55200e
+Sales: 2800e
+Result: -52400e
+
+### Lecture commercial game production
+
+Lecture: Commercial game production
+Lecturer: Mikko Tyni
+
+Life cycle of a game project
+
+Concept
+
+Game concept should have at least the following information:
+
+Title
+Platform, Genre, Audience, Market
+Business model (premium / F2P)
+Game pillars
+Core loops (repetitive parts of gameplay)
+Session & play-through time
+
+Pre-production:
+
+Research, inspiration, benchmark, analysis
+Documentation
+Pipelines, architecture
+Standards, conventions, tests
+		
+Production:
+
+Production is divided to milestones:
+	Milestones provide leverage and allow progress tracking
+	Milestones are greenlighted and upon approval, developer receives MS payment
+Vertical Slice (= 10-15 minutes demo of "final game"):
+	Pros: Enables early marketing and press coverage as game appears "complete"
+	Cons: To achieve VS target, in many cases throw-away code and assets need to be made and it easily sidetracks priorities on project level
+Production ends in Beta.
+
+Release
+
+Community operation is important nowadays.
+
+Development team
+
+Traditional setup has lead programmer, lead artist etc...
 
 ### Lecture game graphics
 
-### Lecture game graphics
+Lecture: Game Graphics
+Lecturer: Mikko Tyni
+
+Objects: consist of polygons/faces that in turn are divided into triangles, edges and vertices.
+Textures: objects can have different materials that are either procedural or bitmaps.
+Mesh: collection of polygons.
+Tiling: texture is repeated multiple times on 3D surface.
+Pivot: point around which the movement and rotation of the model takes place.
+Polygon count: number of triangles on the object.
+Level of detail: more low-detail versions of the object can be used when it's seen further away.
+
+Modeling techniques
+
+Polygonal modeling is the classic and most used modeling style in games. In polygonal or box modeling, the mesh is built "outwards" by extruding and subdiving.
+
+Bones, rigs, skinning
+
+Objects can be animated using bones which are attached to certain vertices of the mesh, this is called skinning. Usually multiple bones influence the same vertices with different intensity - a process known as weighting. The skeleton configuration and setting up animation controllers is called rigging.
+
+Animation
+
+Animation takes place by moving and rotating bones over the timeline and manipulating their movement curves. Kinematics systems are used to simulate movement chains (FK & IK), e.g. shoulder to hand.
+
+Texturing
+
+Texturing is creation of texture maps.
+Different texture types include e.g. Diffuse, Normal, Alpha and Specular maps.
+
+Rendering
+
+Rendering is the computation of the final picture where the entire 3D scene's geometry, texture and shading information are combined.
+
+Game art
+
+Concept art
+In-game art
+Animation
+UI art
+Marketing art
+Motion graphics
+
+### Lecture game Project Execution
+
+Lecture: Game Project Execution
+Lecturer: Mikko Tyni
+
+Publisher
+
+Publisher is not needed, but provides marketing muscle.
+
+Free to play
+
+Leading business model in gaming.
+Over 90% of all mobile games revenue in 2016.
+Minimal barrier of entry for the user.
+
+Development of free to play game
+
+Minimum Viable Product.
+Game should be released to market as fast as actual production is just a portion of its life span.
+
+Soft launch
+
+Game is released for test markets.
+Purpose of the Soft Launch is to gather data.
+
+Hard launch
+
+Release of the game to all markets.
+Localized versions for all market-relevant languages.
+Digital marketplace featuring.
+Advertising.
+Youtubers.
+Press coverage.
+Paid downloads.
+Active community.
+
+Servicing
+
+Most modern mobile game life span can be divided to Production & Live phases. During Live phase the game is regularly updated and new content released.
+
+Development teams
+
+Modern mobile game development has its roots in Agile/Lean driven thinking. Ideal of small, highly autonomous expert teams without rigid hierarchy "6 guys, 6 months" mentality.
+
+Marketing
+
+Mobile game marketing is centered on User Acquisition.
+Paid installs help provide initial chart boost.
+
+Mobile game Art
+
+Challenges
+
+Variety of devies.
+Optimazation.
+Localization friendly design.
+
+UI/UX design
+
+UI: looks.
+UX: functionality.
+
+2D art
+
+Usually high-res raster images based on vector art.
+	
+3D art
+
+Multi-channel texturing is costy.
+Texture memory optimization.
+Alphas should be avoided.
+Polygon resolution practically has no hard limits. Hero assets usually 5k-10k triangles.
+
+Free to play 101
+
+Game is provided as a service.
+Players expect game to provide fresh content and genuine progression.
+
+Core loop
+
+Should always be free
+
+Retention
+
+Retention: User returning to the game after 1st/Nth playing session. Only by high retention monetization can happen.
+
+### Lecture entrepreneurship in game industry
+
+Lecture: Entrepreneurship in game industry
+Lecturer: Mikko Tyni
+
+### Lecture marketing in game industry
+
+Lecture: Marketing in game industry
+Lecturer: Klaus Kääriäinen
