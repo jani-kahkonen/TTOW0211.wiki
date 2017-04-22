@@ -38,3 +38,27 @@ Players like:
 * explorers
 * socializers
 * killers
+
+### Activity loops
+
+engagement loops:
+
+* ratings
+* quests
+* rewards
+* currency
+
+progression loops:
+
+* levels
+* skills
+
+### What makes playing the game fun?
+
+* freedom
+* progression
+* competition
+
+### Game genre
+
+Massively multiplayer online role-playing game.
