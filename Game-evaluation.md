@@ -1,1 +1,28 @@
 # Game evaluation
+
+## A
+
+Game: World of warcraft
+
+* massively multiplayer online game
+* role-playing game
+* game content
+* player vs player (arena)
+
+## B
+
+Game mechanics:
+
+* role-playing
+* game modes (PVE, PVP)
+* action points (rage, mana)
+* capture/eliminate (achievments)
+
+## C
+
+### Business objectives
+
+* subscription
+* sell in-game objects
+* expansion packs
+
