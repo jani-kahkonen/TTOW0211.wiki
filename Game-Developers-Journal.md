@@ -56,6 +56,10 @@ Lecturer: Dmitri Z
 
 Make a game ready for releasing before establishing your company.
 
+
+***
+
+
 ### Lecture manuscripting, synopsis
 
 Lecture: Manuscripting, synopsis
@@ -66,6 +70,10 @@ Lecturer: Ilari Miikkulainen
 * Characters
 * Protagonist
 * Antagonist
+
+
+***
+
 
 ### Lecture game design & post-mortem analysis
 
@@ -189,6 +197,10 @@ Development team
 
 Traditional setup has lead programmer, lead artist etc...
 
+
+***
+
+
 ### Lecture game graphics
 
 Lecture: Game Graphics
@@ -266,6 +278,10 @@ Game art
 * UI art
 * Marketing art
 * Motion graphics
+
+
+***
+
 
 ### Lecture game Project Execution
 
@@ -418,11 +434,19 @@ Retention
 
 Retention: User returning to the game after 1st/Nth playing session. Only by high retention monetization can happen.
 
+
+***
+
+
 ### Lecture entrepreneurship in game industry
 
 Lecture: Entrepreneurship in game industry
 
 Lecturer: Mikko Tyni
+
+
+***
+
 
 ### Lecture marketing in game industry
 
