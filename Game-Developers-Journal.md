@@ -51,6 +51,7 @@ Mind maps:
 ### Lecture game project experiences
 
 Lecture: Game project experiences
+
 Lecturer: Dmitri Z
 
 Make a game ready for releasing before establishing your company.
@@ -58,6 +59,7 @@ Make a game ready for releasing before establishing your company.
 ### Lecture manuscripting, synopsis
 
 Lecture: Manuscripting, synopsis
+
 Lecturer: Ilari Miikkulainen
 
 * Story
@@ -68,6 +70,7 @@ Lecturer: Ilari Miikkulainen
 ### Lecture game design & post-mortem analysis
 
 Lecture: Game Design & Post-mortem Analysis
+
 Lecturer: Klaus Kääriäinen
 
 How to make a good game
@@ -85,13 +88,19 @@ Post-mortem
 * What should they have done differently?
 
 Gunnheim:
+
 Costs: 124200e
+
 Sales: 12000e
+
 Result: -112200e
 
 Hypersensitive bob:
+
 Costs: 55200e
+
 Sales: 2800e
+
 Result: -52400e
 
 ### Lecture commercial game production
@@ -142,6 +151,7 @@ Traditional setup has lead programmer, lead artist etc...
 ### Lecture game graphics
 
 Lecture: Game Graphics
+
 Lecturer: Mikko Tyni
 
 Objects: consist of polygons/faces that in turn are divided into triangles, edges and vertices.
@@ -185,6 +195,7 @@ Game art
 ### Lecture game Project Execution
 
 Lecture: Game Project Execution
+
 Lecturer: Mikko Tyni
 
 Publisher
@@ -242,6 +253,7 @@ Localization friendly design.
 UI/UX design
 
 UI: looks.
+
 UX: functionality.
 
 2D art
@@ -251,13 +263,17 @@ Usually high-res raster images based on vector art.
 3D art
 
 Multi-channel texturing is costy.
+
 Texture memory optimization.
+
 Alphas should be avoided.
+
 Polygon resolution practically has no hard limits. Hero assets usually 5k-10k triangles.
 
 Free to play 101
 
 Game is provided as a service.
+
 Players expect game to provide fresh content and genuine progression.
 
 Core loop
@@ -271,9 +287,11 @@ Retention: User returning to the game after 1st/Nth playing session. Only by hig
 ### Lecture entrepreneurship in game industry
 
 Lecture: Entrepreneurship in game industry
+
 Lecturer: Mikko Tyni
 
 ### Lecture marketing in game industry
 
 Lecture: Marketing in game industry
+
 Lecturer: Klaus Kääriäinen
