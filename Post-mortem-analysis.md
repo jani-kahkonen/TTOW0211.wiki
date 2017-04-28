@@ -28,6 +28,23 @@ Throughout the life of the project, more than 50 people worked in one way or ano
 * Undervalued editor
 * Inadequate planning
 
+## Diablo II
+
+**What Went Right:**
+
+* Cinematics
+* Sounds
+* Atmosphere of the game
+* Workmanship
+* Quality of the game
+* Marketing
+
+**What Went Wrong:**
+
+* Amount of work
+* Scheduling
+* Managing
+
 ## 2. List of 10 Game design process pitfalls
 
 * Not Structuring Time For Game Playing
