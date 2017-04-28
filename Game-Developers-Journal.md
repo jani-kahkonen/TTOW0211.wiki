@@ -423,7 +423,13 @@ In week 6, I created the drowning functionality for player. Also i did some adju
 
 **Examples**
 
+* [Normal map](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/normal.png)
+
+* [Specular map](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/specular.png)
+
 **References**
+
+* 
 
 ### Self evaluation
 
