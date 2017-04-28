@@ -453,3 +453,21 @@ Lecturer: Mikko Tyni
 Lecture: Marketing in game industry
 
 Lecturer: Klaus Kääriäinen
+
+## Project work
+
+### Week 1
+
+### Week 2
+
+### Week 3
+
+### Week 4
+
+### Week 5
+
+### Week 6
+
+### Week 7
+
+### Week 8
