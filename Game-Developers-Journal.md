@@ -473,6 +473,10 @@ In week 1, I learned how to create a terrain from an image and how it is importe
 
 * Terrain from heightmap
 
+**References**
+
+[Introduction to Heightmaps](https://unity3d.com/learn/tutorials/topics/graphics/terrain-introduction-heightmaps)
+
 ### Week 2
 
 In week 2, I created player falling functionality and night time scene. Later i found FPSWalker script what replaces our default FPSController. An enhanced version of the FPSWalker allows for both walking and running, the capability of detecting falling, sliding down slopes and anti-Bump code that eliminates irritating "bump" you get when trying to walk down moderately inclined slopes when using the default script.
