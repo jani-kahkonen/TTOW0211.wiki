@@ -39,14 +39,14 @@ Programmer.
 
 ### Pre-course assignment PCA4
 
-Game ideas:
+#### Game ideas
 
 * Third-person role-playing.
 * First-person role-playing.
 * First-person shooter. (survival)
 * Third-person strategy. (survival)
 
-Mind maps:
+#### Mind maps
 
 * [Map_01](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
 * [Map_02](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
@@ -57,52 +57,36 @@ Mind maps:
 
 ### Lecture game project experiences
 
-Lecture: Game project experiences
+**Lecture: Game project experiences**
 
-Lecturer: Dmitri Z
+**Lecturer: Dmitri Z**
 
 Make a game ready for releasing before establishing your company.
 
-
-***
-
-
 ### Lecture manuscripting, synopsis
 
-Lecture: Manuscripting, synopsis
+**Lecture: Manuscripting, synopsis**
 
-Lecturer: Ilari Miikkulainen
+**Lecturer: Ilari Miikkulainen**
 
 * Story
 * Characters
 * Protagonist
 * Antagonist
 
-
-***
-
-
 ### Lecture game design & post-mortem analysis
 
-Lecture: Game Design & Post-mortem Analysis
+**Lecture: Game Design & Post-mortem Analysis**
 
-Lecturer: Klaus Kääriäinen
+**Lecturer: Klaus Kääriäinen**
 
-
-***
-
-
-How to make a good game
+#### How to make a good game
 
 * Fanbase before release.
 * Proper core loop.
 * Polished features.
 
-
-***
-
-
-Post-mortem
+#### Post-mortem
 
 * Was the game a hit?
 * What made the game especially good?
@@ -110,11 +94,7 @@ Post-mortem
 * How does it differentiate from other games?
 * What should they have done differently?
 
-
-***
-
-
-Gunnheim:
+#### Gunnheim:
 
 Costs: 124200e
 
@@ -122,11 +102,7 @@ Sales: 12000e
 
 Result: -112200e
 
-
-***
-
-
-Hypersensitive bob:
+#### Hypersensitive bob
 
 Costs: 55200e
 
@@ -134,21 +110,13 @@ Sales: 2800e
 
 Result: -52400e
 
-
-***
-
-
 ### Lecture commercial game production
 
-Lecture: Commercial game production
+**Lecture: Commercial game production***
 
-Lecturer: Mikko Tyni
+**Lecturer: Mikko Tyni**
 
-
-***
-
-
-Concept
+#### Concept
 
 Game concept should have at least the following information:
 
@@ -159,22 +127,14 @@ Game concept should have at least the following information:
 * Core loops (repetitive parts of gameplay)
 * Session & play-through time
 
+#### Pre-production
 
-***
-
-
-Pre-production
-
-Research, inspiration, benchmark, analysis
-Documentation
-Pipelines, architecture
-Standards, conventions, tests
-
-
-***
-
+* Research, inspiration, benchmark, analysis
+* Documentation
+* Pipelines, architecture
+* Standards, conventions, tests
 		
-Production
+#### Production
 
 Production is divided to milestones:
 
@@ -188,41 +148,27 @@ Vertical Slice (= 10-15 minutes demo of "final game"):
 
 Production ends in Beta.
 
-
-***
-
-
-Release
+#### Release
 
 Community operation is important nowadays.
 
-
-***
-
-
-Development team
+#### Development team
 
 Traditional setup has lead programmer, lead artist etc...
 
-
-***
-
-
 ### Lecture game graphics
 
-Lecture: Game Graphics
+***Lecture: Game Graphics**
 
-Lecturer: Mikko Tyni
+**Lecturer: Mikko Tyni**
 
+**Objects**
 
-***
-
-
-Objects: consist of polygons/faces that in turn are divided into triangles, edges and vertices.
+* Consist of polygons/faces that in turn are divided into triangles, edges and vertices.
 
 **Textures**
 
-* objects can have different materials that are either procedural or bitmaps.
+* Objects can have different materials that are either procedural or bitmaps.
 
 **Mesh**
 
@@ -244,28 +190,28 @@ Objects: consist of polygons/faces that in turn are divided into triangles, edge
 
 * More low-detail versions of the object can be used when it's seen further away.
 
-Modeling techniques
+#### Modeling techniques
 
 Polygonal modeling is the classic and most used modeling style in games. In polygonal or box modeling, the mesh is built "outwards" by extruding and subdiving.
 
-Bones, rigs, skinning
+#### Bones, rigs and skinning
 
 Objects can be animated using bones which are attached to certain vertices of the mesh, this is called skinning. Usually multiple bones influence the same vertices with different intensity - a process known as weighting. The skeleton configuration and setting up animation controllers is called rigging.
 
-Animation
+#### Animation
 
 Animation takes place by moving and rotating bones over the timeline and manipulating their movement curves. Kinematics systems are used to simulate movement chains (FK & IK), e.g. shoulder to hand.
 
-Texturing
+#### Texturing
 
 Texturing is creation of texture maps.
 Different texture types include e.g. Diffuse, Normal, Alpha and Specular maps.
 
-Rendering
+#### Rendering
 
 Rendering is the computation of the final picture where the entire 3D scene's geometry, texture and shading information are combined.
 
-Game art
+#### Game art
 
 * Concept art
 * In-game art
@@ -280,27 +226,27 @@ Game art
 
 **Lecturer: Mikko Tyni**
 
-Publisher
+#### Publisher
 
 Publisher is not needed, but provides marketing muscle.
 
-Free to play
+#### Free to play
 
 * Leading business model in gaming.
 * Over 90% of all mobile games revenue in 2016.
 * Minimal barrier of entry for the user.
 
-Development of free to play game
+#### Development of free to play game
 
 * Minimum Viable Product.
 * Game should be released to market as fast as actual production is just a portion of its life span.
 
-Soft launch
+#### Soft launch
 
 * Game is released for test markets.
 * Purpose of the Soft Launch is to gather data.
 
-Hard launch
+#### Hard launch
 
 * Release of the game to all markets.
 * Localized versions for all market-relevant languages.
@@ -311,53 +257,53 @@ Hard launch
 * Paid downloads.
 * Active community.
 
-Servicing
+#### Servicing
 
 Most modern mobile game life span can be divided to Production & Live phases. During Live phase the game is regularly updated and new content released.
 
-Development teams
+#### Development teams
 
 Modern mobile game development has its roots in Agile/Lean driven thinking. Ideal of small, highly autonomous expert teams without rigid hierarchy "6 guys, 6 months" mentality.
 
-Marketing
+#### Marketing
 
 * Mobile game marketing is centered on User Acquisition.
 * Paid installs help provide initial chart boost.
 
-Mobile game Art
+#### Mobile game Art
 
-Challenges
+##### Challenges
 
 * Variety of devies.
 * Optimazation.
 * Localization friendly design.
 
-UI/UX design
+##### UI/UX design
 
 * UI: looks.
 * UX: functionality.
 
-2D art
+##### 2D art
 
 Usually high-res raster images based on vector art.
 	
-3D art
+##### 3D art
 
 * Multi-channel texturing is costy.
 * Texture memory optimization.
 * Alphas should be avoided.
 * Polygon resolution practically has no hard limits. Hero assets usually 5k-10k triangles.
 
-Free to play 101
+#### Free to play 101
 
 * Game is provided as a service.
 * Players expect game to provide fresh content and genuine progression.
 
-Core loop
+#### Core loop
 
 * Should always be free
 
-Retention
+#### Retention
 
 Retention: User returning to the game after 1st/Nth playing session. Only by high retention monetization can happen.
 
