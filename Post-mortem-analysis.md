@@ -2,7 +2,7 @@
 
 ## 1. Examine first what went right and what went wrong in different game projects.
 
-Doom 2016
+****Doom 2016
 
 Editors Liked:
 
@@ -13,6 +13,7 @@ Editors Liked:
 * Exploratory platforming
 
 Editors Didn't Like:
+
 * Some guns don't sound right
 * Mediocre visuals, especially the art design for Hell
 * Repetitive arenas
