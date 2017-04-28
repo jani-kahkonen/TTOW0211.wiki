@@ -533,12 +533,26 @@ In week 4, I learned how to create foggy and blurry effects with Unity3D engine 
 
 ### Week 5
 
+**Tasks**
+
 -Cabin model
+
+**Examples**
 
 [Cabin floorplan](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin_floorplan.png)
 
 [Cabin](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin.png)
 
+**References**
+
+[Blender Tutorial Series - Building a House](https://www.youtube.com/watch?v=nVqzu4JGwx0)
+
 ### Week 6
 
--Drowning
+**Tasks**
+
+-Drowning functionality
+
+-Light adjustments
+
+-Fog adjustments
