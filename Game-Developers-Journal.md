@@ -467,7 +467,7 @@ We officially started the game project on 13.3.
 
 ### Week 1
 
-In week 1, I learned how to create a terrain from an image and how it is imported into Unity. We used a 16-bit raw image format in the heightmap.
+In week 1, I learned how to create a terrain from an image and how it is imported into Unity. We used a 16-bit raw image format in the heightmap. Heightmap is a raster image used to store values, such as surface elevation data, for display in 3D computer graphics.
 
 **Tasks**
 
