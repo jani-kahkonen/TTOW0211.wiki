@@ -533,11 +533,7 @@ In week 4, I learned how to create foggy and blurry image effects with Unity3D e
 
 ### Week 5
 
-In week 5, I learned how to create 3D models and how to apply different materials and textures to the models with Blender.
-
-* Textures are used to change the visual appearance of our mesh by mapping colours and patterns onto its surfaces.
-
-* Materials are used to determine how our object will react to any light sources.
+In week 5, I learned how to create 3D models and how to apply different materials and textures to the models with Blender. Textures are used to change the visual appearance of our mesh by mapping colours and patterns onto its surfaces. Materials are used to determine how our object will react to any light sources.
 
 **Tasks**
 
