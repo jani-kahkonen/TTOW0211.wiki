@@ -429,7 +429,9 @@ In week 6, I created the drowning functionality for player. Also i did some adju
 
 **References**
 
-* 
+* [Normal map](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
+
+* [Specular map](https://docs.unity3d.com/Manual/shader-NormalSpecular.html)
 
 ### Self evaluation
 
