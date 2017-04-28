@@ -20,6 +20,7 @@
   * Week 4
   * Week 5
   * Week 6
+  * Self evaluation
 
 ## Pre-course assignments
 
