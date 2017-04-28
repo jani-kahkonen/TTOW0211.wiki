@@ -5,6 +5,7 @@
 * Pre-course assignments
   * Pre-course assignment PCA1
   * Pre-course assignment PCA4
+* Game design assignments
 * Lectures
   * Lecture game project experiences
   * Lecture manuscripting, synopsis
@@ -45,6 +46,8 @@ Programmer.
 
 * [Map_01](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
 * [Map_02](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
+
+## Game design assignments
 
 ## Lectures
 
