@@ -5,19 +5,14 @@
 * Pre-course assignments
   * Pre-course assignment PCA1
   * Pre-course assignment PCA4
-* Game design assignments
-  * Assignment 1
-  * Assignment 2
-  * Assignment 3
-  * Assignment 4
 * Lectures
   * Lecture game project experiences
   * Lecture manuscripting, synopsis
   * Lecture game design & post-mortem analysis
-  * Lecture game design theory
+  * Lecture commercial game production
   * Lecture game graphics
-  * Lecture game graphics
-* Project work
+  * Lecture game project execution
+* Project
   * Week 1
   * Week 2
   * Week 3
@@ -50,8 +45,6 @@ Programmer.
 
 * [Map_01](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
 * [Map_02](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
-
-## Assignments
 
 ## Lectures
 
@@ -220,9 +213,9 @@ Rendering is the computation of the final picture where the entire 3D scene's ge
 * Marketing art
 * Motion graphics
 
-### Lecture game Project Execution
+### Lecture game project execution
 
-**Lecture: Game Project Execution**
+**Lecture: game project execution**
 
 **Lecturer: Mikko Tyni**
 
