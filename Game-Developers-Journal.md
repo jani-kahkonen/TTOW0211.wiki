@@ -476,13 +476,21 @@ Lecturer: Klaus Kääriäinen
 
 -Light effects
 
+[Light effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/light.png)
+
 ### Week 4
 
 -Underwater effects
 
+[Underwater effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/underwater.png)
+
 ### Week 5
 
 -Cabin model
+
+[http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin_floorplan.png](Cabin floorplan)
+
+[Cabin](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin.png)
 
 ### Week 6
 
