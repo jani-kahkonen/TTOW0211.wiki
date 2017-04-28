@@ -513,7 +513,7 @@ In week 3, I learned how to make light effects with Unity3D. I found sun shafts 
 
 ### Week 4
 
-In week 4, I learned how to create foggy and blurry effects with Unity3D engine to give the illusion of being underwater environment.
+In week 4, I learned how to create foggy and blurry effects with Unity3D engine to give the illusion of being underwater environment. I found bloom and blur image effect scripts in the Unity3D standard assets, which I used with underwater script to create illusion of being underwater environment.
 
 **Tasks**
 
