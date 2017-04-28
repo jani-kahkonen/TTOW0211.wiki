@@ -513,7 +513,7 @@ In week 3, I learned how to make light effects with Unity3D. I found sun shafts 
 
 ### Week 4
 
-In week 4, I learned how to make underwater effects with Unity3D.
+In week 4, I learned how to create foggy and blurry effects with Unity3D engine to give the illusion of being underwater environment.
 
 -Underwater effects
 
