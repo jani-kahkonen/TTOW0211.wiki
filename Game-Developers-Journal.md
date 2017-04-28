@@ -471,7 +471,7 @@ In week 1, I learned how to create a terrain from an image and how it is importe
 
 **Tasks**
 
--Terrain from heightmap
+* Terrain from heightmap
 
 ### Week 2
 
@@ -479,9 +479,9 @@ In week 2, I created player falling script and night time scene.
 
 **Tasks**
 
--Player falling
+* Player falling
 
--Night time scene
+* Night time scene
 
 ### Week 3
 
@@ -489,7 +489,7 @@ In week 3, I learned how to make light effects with Unity3D. I found sun shafts 
 
 **Tasks**
 
--Light effects
+* Light effects
 
 Example of the Sun Shafts effect:
 
