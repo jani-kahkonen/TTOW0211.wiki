@@ -488,7 +488,7 @@ Lecturer: Klaus Kääriäinen
 
 -Cabin model
 
-[http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin_floorplan.png](Cabin floorplan)
+[Cabin floorplan](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin_floorplan.png)
 
 [Cabin](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin.png)
 
