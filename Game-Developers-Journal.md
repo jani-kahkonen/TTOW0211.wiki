@@ -158,7 +158,7 @@ Traditional setup has lead programmer, lead artist etc...
 
 ### Lecture game graphics
 
-***Lecture: Game Graphics**
+**Lecture: Game Graphics**
 
 **Lecturer: Mikko Tyni**
 
@@ -322,6 +322,8 @@ Retention: User returning to the game after 1st/Nth playing session. Only by hig
 ## Project work
 
 We officially started the game project on 13.3.
+
+https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames
 
 ### Week 1
 
