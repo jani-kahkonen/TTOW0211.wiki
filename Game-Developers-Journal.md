@@ -220,62 +220,50 @@ Lecturer: Mikko Tyni
 
 Objects: consist of polygons/faces that in turn are divided into triangles, edges and vertices.
 
-Textures: objects can have different materials that are either procedural or bitmaps.
+**Textures**
 
-Mesh: collection of polygons.
+* objects can have different materials that are either procedural or bitmaps.
 
-Tiling: texture is repeated multiple times on 3D surface.
+**Mesh**
 
-Pivot: point around which the movement and rotation of the model takes place.
+* Collection of polygons.
 
-Polygon count: number of triangles on the object.
+**Tiling**
 
-Level of detail: more low-detail versions of the object can be used when it's seen further away.
+* Texture is repeated multiple times on 3D surface.
 
+**Pivot**
 
-***
+* Point around which the movement and rotation of the model takes place.
 
+**Polygon count**
+
+* Number of triangles on the object.
+
+**Level of detail**
+
+* More low-detail versions of the object can be used when it's seen further away.
 
 Modeling techniques
 
 Polygonal modeling is the classic and most used modeling style in games. In polygonal or box modeling, the mesh is built "outwards" by extruding and subdiving.
 
-
-***
-
-
 Bones, rigs, skinning
 
 Objects can be animated using bones which are attached to certain vertices of the mesh, this is called skinning. Usually multiple bones influence the same vertices with different intensity - a process known as weighting. The skeleton configuration and setting up animation controllers is called rigging.
 
-
-***
-
-
 Animation
 
 Animation takes place by moving and rotating bones over the timeline and manipulating their movement curves. Kinematics systems are used to simulate movement chains (FK & IK), e.g. shoulder to hand.
-
-
-***
-
 
 Texturing
 
 Texturing is creation of texture maps.
 Different texture types include e.g. Diffuse, Normal, Alpha and Specular maps.
 
-
-***
-
-
 Rendering
 
 Rendering is the computation of the final picture where the entire 3D scene's geometry, texture and shading information are combined.
-
-
-***
-
 
 Game art
 
@@ -286,27 +274,15 @@ Game art
 * Marketing art
 * Motion graphics
 
-
-***
-
-
 ### Lecture game Project Execution
 
-Lecture: Game Project Execution
+**Lecture: Game Project Execution**
 
-Lecturer: Mikko Tyni
-
-
-***
-
+**Lecturer: Mikko Tyni**
 
 Publisher
 
 Publisher is not needed, but provides marketing muscle.
-
-
-***
-
 
 Free to play
 
@@ -314,27 +290,15 @@ Free to play
 * Over 90% of all mobile games revenue in 2016.
 * Minimal barrier of entry for the user.
 
-
-***
-
-
 Development of free to play game
 
 * Minimum Viable Product.
 * Game should be released to market as fast as actual production is just a portion of its life span.
 
-
-***
-
-
 Soft launch
 
 * Game is released for test markets.
 * Purpose of the Soft Launch is to gather data.
-
-
-***
-
 
 Hard launch
 
@@ -347,40 +311,20 @@ Hard launch
 * Paid downloads.
 * Active community.
 
-
-***
-
-
 Servicing
 
 Most modern mobile game life span can be divided to Production & Live phases. During Live phase the game is regularly updated and new content released.
 
-
-***
-
-
 Development teams
 
 Modern mobile game development has its roots in Agile/Lean driven thinking. Ideal of small, highly autonomous expert teams without rigid hierarchy "6 guys, 6 months" mentality.
-
-
-***
-
 
 Marketing
 
 * Mobile game marketing is centered on User Acquisition.
 * Paid installs help provide initial chart boost.
 
-
-***
-
-
 Mobile game Art
-
-
-***
-
 
 Challenges
 
@@ -388,26 +332,14 @@ Challenges
 * Optimazation.
 * Localization friendly design.
 
-
-***
-
-
 UI/UX design
 
 * UI: looks.
 * UX: functionality.
 
-
-***
-
-
 2D art
 
 Usually high-res raster images based on vector art.
-
-
-***
-
 	
 3D art
 
@@ -416,50 +348,30 @@ Usually high-res raster images based on vector art.
 * Alphas should be avoided.
 * Polygon resolution practically has no hard limits. Hero assets usually 5k-10k triangles.
 
-
-***
-
-
 Free to play 101
 
 * Game is provided as a service.
 * Players expect game to provide fresh content and genuine progression.
 
-
-***
-
-
 Core loop
 
 * Should always be free
-
-
-***
-
 
 Retention
 
 Retention: User returning to the game after 1st/Nth playing session. Only by high retention monetization can happen.
 
-
-***
-
-
 ### Lecture entrepreneurship in game industry
 
-Lecture: Entrepreneurship in game industry
+**Lecture: Entrepreneurship in game industry**
 
-Lecturer: Mikko Tyni
-
-
-***
-
+**Lecturer: Mikko Tyni**
 
 ### Lecture marketing in game industry
 
-Lecture: Marketing in game industry
+**Lecture: Marketing in game industry**
 
-Lecturer: Klaus Kääriäinen
+**Lecturer: Klaus Kääriäinen**
 
 ## Project work
 
@@ -577,15 +489,15 @@ In week 6, I created the drowning functionality for our player. Also i did some 
 
 My main roles in the project were:
 
-Programmer
+**Programmer**
 
 My role as a programmer focused mainly on creating graphic effects such as atmospheric and underwater effects. I had no previous experience of the game development in the Unity3D.
 
-Artist
+**Artist**
 
 My role as an artist focused mainly on 3d modeling (Cabin) and 2d texturing (Cabin textures). I had no previous experience in 3D modeling in the Blender.
 
-Things that I learned:
+**Things that I learned:**
 
 * Unity3D
 * Blender
