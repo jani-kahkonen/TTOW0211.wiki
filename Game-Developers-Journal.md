@@ -33,6 +33,10 @@ Game development role:
 
 Programmer.
 
+### Pre-course assignment PCA3
+
+[Roll-a-Ball](http://student.labranet.jamk.fi/~H9575/Game%20development/Roll%20a%20Ball/)
+
 ### Pre-course assignment PCA4
 
 #### Game ideas
