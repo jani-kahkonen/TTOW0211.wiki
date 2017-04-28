@@ -49,10 +49,10 @@ Programmer.
 
 ## Game design assignments
 
-* assignment 1:
-* assignment 2:
-* assignment 3:
-* assignment 4:
+* Assignment 1: [Game developers journal](https://github.com/jani-kahkonen/TTOW0211/wiki/Game-Developers-Journal)
+* Assignment 2: 
+* Assignment 3:
+* Assignment 4:
 
 ## Lectures
 
