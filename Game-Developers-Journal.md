@@ -323,7 +323,7 @@ Retention: User returning to the game after 1st/Nth playing session. Only by hig
 
 We officially started the game project on 13.3.
 
-https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames
+Link to the project repository: [game-development-project-2017-korpimetsagames](https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames)
 
 ### Week 1
 
