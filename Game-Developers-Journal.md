@@ -470,6 +470,7 @@ Lecturer: Klaus Kääriäinen
 ### Week 2
 
 -Player falling
+
 -Night time scene
 
 ### Week 3
