@@ -2,6 +2,23 @@
 
 ## 1. Examine first what went right and what went wrong in different game projects.
 
+Doom 2016
+
+Editors Liked:
+
+* Resurrects the best parts of arena-shooter design
+* "Insanely" fast shooting
+* SnapMap works very well
+* Stupidly fun single player campaign
+* Exploratory platforming
+
+Editors Didn't Like:
+* Bolted-on (and unnecessary at best) multiplayer
+* Some guns don't sound right
+* Mediocre visuals, especially the art design for Hell
+* Being taunted with the Carlton Dance
+* Repetitive arenas
+
 ## 2. List of 10 Game design process pitfalls
 
 * Not Structuring Time For Game Playing
