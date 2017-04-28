@@ -2,11 +2,11 @@
 
 ## 1. Examine first what went right and what went wrong in different game projects.
 
-**Thief: The Dark Project**
+## Thief: The Dark Project
 
 Throughout the life of the project, more than 50 people worked in one way or another on Thief.
 
-Problems:
+**Problems:**
 
 * Task underestimation
 * Low morale
@@ -14,7 +14,7 @@ Problems:
 * Poor documentation
 * Insufficient up-front specification
 
-What Went Right:
+**What Went Right:**
 
 * Designing data-driven tools
 * Sounds
@@ -22,7 +22,7 @@ What Went Right:
 * Objectives and difficulty
 * Multiple narrow-purpose scripting solutions
 
-What Went Wrong:
+**What Went Wrong:**
 
 * AI
 * An uncertain renderer
