@@ -13,10 +13,8 @@ Editors Liked:
 * Exploratory platforming
 
 Editors Didn't Like:
-* Bolted-on (and unnecessary at best) multiplayer
 * Some guns don't sound right
 * Mediocre visuals, especially the art design for Hell
-* Being taunted with the Carlton Dance
 * Repetitive arenas
 
 ## 2. List of 10 Game design process pitfalls
