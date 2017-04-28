@@ -555,7 +555,7 @@ In week 5, I learned how to create 3D models and how to apply different material
 
 ### Week 6
 
-In week 6, I created the drowning functionality for our player. also i did some adjustments to the light and the fog that the atmosphere to be more realistic.
+In week 6, I created the drowning functionality for our player. Also i did some adjustments to the light and the fog settings to make the atmosphere look and feel more realistic.
 
 **Tasks**
 
