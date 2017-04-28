@@ -307,18 +307,6 @@ Usually high-res raster images based on vector art.
 
 Retention: User returning to the game after 1st/Nth playing session. Only by high retention monetization can happen.
 
-### Lecture entrepreneurship in game industry
-
-**Lecture: Entrepreneurship in game industry**
-
-**Lecturer: Mikko Tyni**
-
-### Lecture marketing in game industry
-
-**Lecture: Marketing in game industry**
-
-**Lecturer: Klaus Kääriäinen**
-
 ## Project work
 
 We officially started the game project on 13.3.
