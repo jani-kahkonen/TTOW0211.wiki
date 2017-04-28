@@ -463,11 +463,21 @@ Lecturer: Klaus Kääriäinen
 
 ## Project work
 
+We officially started the game project on 13.3.
+
 ### Week 1
+
+In week 1, I learned how to create a terrain from an image and how it is imported into Unity. We used a 16-bit raw image format in the heightmap.
+
+**Tasks**
 
 -Terrain from heightmap
 
 ### Week 2
+
+In week 2, I created player falling script and night time scene.
+
+**Tasks**
 
 -Player falling
 
@@ -475,7 +485,13 @@ Lecturer: Klaus Kääriäinen
 
 ### Week 3
 
+In week 3, I learned how to make light effects with Unity3D. I found sun shafts image effect script in the Unity standard assets. The Sun Shafts image effect simulates the radial light scattering (also known as the “god ray” effect) that arises when a very bright light source is partly obscured.
+
+**Tasks**
+
 -Light effects
+
+Example of the Sun Shafts effect:
 
 [Light effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/light.png)
 
