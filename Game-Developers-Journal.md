@@ -49,6 +49,11 @@ Programmer.
 
 ## Game design assignments
 
+* assignment 1:
+* assignment 2:
+* assignment 3:
+* assignment 4:
+
 ## Lectures
 
 ### Lecture game project experiences
