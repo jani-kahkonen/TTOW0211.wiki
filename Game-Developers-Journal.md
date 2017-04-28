@@ -499,7 +499,7 @@ In week 3, I learned how to make light effects with Unity3D. I found sun shafts 
 
 * Light effects
 
-Example of the Sun Shafts effect:
+**Examples**
 
 [Light effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/light.png)
 
@@ -507,7 +507,13 @@ Example of the Sun Shafts effect:
 
 -Underwater effects
 
+**Examples**
+
 [Underwater effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/underwater.png)
+
+**References**
+
+[Underwater Script](http://wiki.unity3d.com/index.php?title=Underwater_Script)
 
 ### Week 5
 
