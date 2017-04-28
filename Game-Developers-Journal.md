@@ -477,7 +477,7 @@ In week 1, I learned how to create a terrain from an image and how it is importe
 
 **References**
 
-[Introduction to Heightmaps](https://unity3d.com/learn/tutorials/topics/graphics/terrain-introduction-heightmaps)
+* [Introduction to Heightmaps](https://unity3d.com/learn/tutorials/topics/graphics/terrain-introduction-heightmaps)
 
 ### Week 2
 
@@ -493,7 +493,7 @@ In week 2, I created player falling functionality and night time scene. Later i 
 
 **References**
 
-[FPSWalkerEnhanced](http://wiki.unity3d.com/index.php?title=FPSWalkerEnhanced)
+* [FPSWalkerEnhanced](http://wiki.unity3d.com/index.php?title=FPSWalkerEnhanced)
 
 ### Week 3
 
@@ -505,11 +505,11 @@ In week 3, I learned how to make light image effects with Unity3D. I found sun s
 
 **Examples**
 
-[Light effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/light.png)
+* [Light effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/light.png)
 
 **References**
 
-[Sun shafts](https://docs.unity3d.com/es/current/Manual/script-SunShafts.html)
+* [Sun shafts](https://docs.unity3d.com/es/current/Manual/script-SunShafts.html)
 
 ### Week 4
 
@@ -521,15 +521,15 @@ In week 4, I learned how to create foggy and blurry image effects with Unity3D e
 
 **Examples**
 
-[Underwater effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/underwater.png)
+* [Underwater effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/underwater.png)
 
 **References**
 
-[Bloom](https://docs.unity3d.com/550/Documentation/Manual/script-Bloom.html)
+* [Bloom](https://docs.unity3d.com/550/Documentation/Manual/script-Bloom.html)
 
-[Blur](https://docs.unity3d.com/540/Documentation/Manual/script-Blur.html)
+* [Blur](https://docs.unity3d.com/540/Documentation/Manual/script-Blur.html)
 
-[Underwater Script](http://wiki.unity3d.com/index.php?title=Underwater_Script)
+* [Underwater Script](http://wiki.unity3d.com/index.php?title=Underwater_Script)
 
 ### Week 5
 
@@ -541,13 +541,13 @@ In week 5, I learned how to create 3D models and how to apply different material
 
 **Examples**
 
-[Cabin floorplan](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin_floorplan.png)
+* [Cabin floorplan](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin_floorplan.png)
 
-[Cabin](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin.png)
+* [Cabin](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/cabin.png)
 
 **References**
 
-[Blender Tutorial Series - Building a House](https://www.youtube.com/watch?v=nVqzu4JGwx0)
+* [Blender Tutorial Series - Building a House](https://www.youtube.com/watch?v=nVqzu4JGwx0)
 
 ### Week 6
 
