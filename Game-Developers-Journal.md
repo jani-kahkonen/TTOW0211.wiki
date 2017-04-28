@@ -481,7 +481,7 @@ In week 1, I learned how to create a terrain from an image and how it is importe
 
 ### Week 2
 
-In week 2, I created player falling functionality and night time scene. Later i found FPSWalker script what replaces our default FPSController. An enhanced version of the FPSWalker allows for both walking and running, the capability of detecting falling, sliding down slopes and anti-Bump code that eliminates irritating "bump" you get when trying to walk down moderately inclined slopes when using the default script.
+In week 2, I created player falling functionality and night time scene. Later i found the enhanced FPSWalker script that replaced our default FPSController. An enhanced version of the FPSWalker allows for both walking and running, the capability of detecting falling, sliding down slopes and anti-Bump code that eliminates irritating "bump" you get when trying to walk down moderately inclined slopes when using the default script.
 
 **Tasks**
 
@@ -497,7 +497,7 @@ In week 2, I created player falling functionality and night time scene. Later i 
 
 ### Week 3
 
-In week 3, I learned how to make light effects with Unity3D. I found sun shafts image effect script in the Unity standard assets. The Sun Shafts image effect simulates the radial light scattering (also known as sun shafts, volumetric lights or god rays image effect) that arises when a very bright light source is partly obscured.
+In week 3, I learned how to make light image effects with Unity3D. I found sun shafts image effect script in the Unity standard assets. The Sun Shafts image effect simulates the radial light scattering (also known as sun shafts, volumetric lights or god rays image effect) that arises when a very bright light source is partly obscured.
 
 **Tasks**
 
@@ -513,7 +513,7 @@ In week 3, I learned how to make light effects with Unity3D. I found sun shafts 
 
 ### Week 4
 
-In week 4, I learned how to create foggy and blurry effects with Unity3D engine to give the illusion of being underwater environment. I found bloom and blur image effect scripts in the Unity3D standard assets, which I used with underwater script to create illusion of being underwater environment.
+In week 4, I learned how to create foggy and blurry image effects with Unity3D engine to give the illusion of being underwater environment. I found bloom and blur image effect scripts in the Unity3D standard assets, which I used with underwater script to create illusion of being underwater environment.
 
 **Tasks**
 
@@ -533,7 +533,7 @@ In week 4, I learned how to create foggy and blurry effects with Unity3D engine 
 
 ### Week 5
 
-In week 5, I learned how to create 3D models and how to apply different materials and textures to the models.
+In week 5, I learned how to create 3D models and how to apply different materials and textures to the models with Blender.
 
 * Textures are used to change the visual appearance of our mesh by mapping colours and patterns onto its surfaces.
 
@@ -554,6 +554,8 @@ In week 5, I learned how to create 3D models and how to apply different material
 [Blender Tutorial Series - Building a House](https://www.youtube.com/watch?v=nVqzu4JGwx0)
 
 ### Week 6
+
+In week 6, I made drowning functionality, light adjustments and fog adjustments.
 
 **Tasks**
 
