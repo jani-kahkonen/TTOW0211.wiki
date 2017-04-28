@@ -517,7 +517,7 @@ In week 4, I learned how to create foggy and blurry effects with Unity3D engine 
 
 **Tasks**
 
--Underwater effects
+* Underwater effects
 
 **Examples**
 
@@ -541,7 +541,7 @@ In week 5, I learned how to create 3D models and how to apply different material
 
 **Tasks**
 
--Cabin model
+* Cabin model
 
 **Examples**
 
@@ -557,8 +557,8 @@ In week 5, I learned how to create 3D models and how to apply different material
 
 **Tasks**
 
--Drowning functionality
+* Drowning functionality
 
--Light adjustments
+* Light adjustments
 
--Fog adjustments
+* Fog adjustments
