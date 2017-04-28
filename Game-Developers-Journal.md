@@ -461,4 +461,5 @@ My role as an artist focused mainly on 3d modeling (Cabin) and 2d texturing (Cab
 * Project skills
 
 **=> Total working hours ~185h
+
 **=> Grade suggestion: 5**
