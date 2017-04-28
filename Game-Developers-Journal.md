@@ -473,6 +473,8 @@ In week 1, I learned how to create a terrain from an image and how it is importe
 
 * Terrain from heightmap
 
+* Pathfinding
+
 **References**
 
 [Introduction to Heightmaps](https://unity3d.com/learn/tutorials/topics/graphics/terrain-introduction-heightmaps)
@@ -516,6 +518,10 @@ In week 4, I learned how to make underwater effects with Unity3D.
 [Underwater effects](http://student.labranet.jamk.fi/~H9575/Game%20development/Isolation/underwater.png)
 
 **References**
+
+[Bloom](https://docs.unity3d.com/550/Documentation/Manual/script-Bloom.html)
+
+[Blur](https://docs.unity3d.com/540/Documentation/Manual/script-Blur.html)
 
 [Underwater Script](http://wiki.unity3d.com/index.php?title=Underwater_Script)
 
