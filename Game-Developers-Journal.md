@@ -17,6 +17,7 @@
   * Lecture game design theory
   * Lecture game graphics
   * Lecture game graphics
+* Project work
 
 ## Pre-course assignments
 
@@ -458,16 +459,25 @@ Lecturer: Klaus Kääriäinen
 
 ### Week 1
 
+-Terrain from heightmap
+
 ### Week 2
+
+-Player falling
+-Night time scene
 
 ### Week 3
 
+-Light effects
+
 ### Week 4
+
+-Underwater effects
 
 ### Week 5
 
+-Cabin model
+
 ### Week 6
 
-### Week 7
-
-### Week 8
+-Drowning
