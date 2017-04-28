@@ -51,8 +51,7 @@ Programmer.
 
 * Assignment 1: [Game developers journal](https://github.com/jani-kahkonen/TTOW0211/wiki/Game-Developers-Journal)
 * Assignment 2: [Game evaluation](https://github.com/jani-kahkonen/TTOW0211/wiki/Game-evaluation)
-* Assignment 3: [Post-mortem analysis](https://github.com/jani-kahkonen/TTOW0211/wiki/Post-mortem-analysis)
-* Assignment 4:
+* Assignment 4: [Post-mortem analysis](https://github.com/jani-kahkonen/TTOW0211/wiki/Post-mortem-analysis)
 
 ## Lectures
 
