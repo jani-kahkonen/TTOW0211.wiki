@@ -475,13 +475,17 @@ In week 1, I learned how to create a terrain from an image and how it is importe
 
 ### Week 2
 
-In week 2, I created player falling functionality and night time scene. Later i found FPSWalker script what replaces our default FPSController. An enhanced version of the FPSWalker allows for both walking and running (either by toggle or by holding down a run key), the capability of detecting falling, optionally sliding down slopes (both those above the Slope Limit and/or objects specifically tagged "Slide") and Anti-Bump code that eliminates irritating "bump" you get when trying to walk down moderately inclined slopes when using the default script.
+In week 2, I created player falling functionality and night time scene. Later i found FPSWalker script what replaces our default FPSController. An enhanced version of the FPSWalker allows for both walking and running, the capability of detecting falling, sliding down slopes and anti-Bump code that eliminates irritating "bump" you get when trying to walk down moderately inclined slopes when using the default script.
 
 **Tasks**
 
 * Player falling
 
 * Night time scene
+
+**References**
+
+[FPSWalkerEnhanced](http://wiki.unity3d.com/index.php?title=FPSWalkerEnhanced)
 
 ### Week 3
 
