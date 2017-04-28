@@ -30,6 +30,14 @@ Throughout the life of the project, more than 50 people worked in one way or ano
 
 ## Diablo II
 
+Release Date: June 28, 2000.
+
+Publisher: Blizzard Entertainment
+
+Full-Time Developers: 40
+
+Length of Development: 3 years.
+
 **What Went Right:**
 
 * Cinematics
@@ -44,6 +52,12 @@ Throughout the life of the project, more than 50 people worked in one way or ano
 * Amount of work
 * Scheduling
 * Managing
+
+**Software Used:**
+
+* 3D Studio Max
+* Photoshop
+* Microsoft Developer Studio/Visual Studio and SourceSafe
 
 ## 2. List of 10 Game design process pitfalls
 
