@@ -411,7 +411,7 @@ In week 5, I learned how to create 3D models and how to apply different material
 
 17.4 - 24.4
 
-In week 6, I created the drowning functionality for our player. Also i did some adjustments to the light and the fog settings to make the atmosphere look and feel more realistic.
+In week 6, I created the drowning functionality for player. Also i did some adjustments to the light and the fog settings to make the atmosphere look and feel more realistic. I created normal and specular maps for the cabin 3D model so that the cabin would look better.
 
 **Tasks**
 
@@ -420,6 +420,10 @@ In week 6, I created the drowning functionality for our player. Also i did some 
 * Light adjustments
 
 * Fog adjustments
+
+**Examples**
+
+**References**
 
 ### Self evaluation
 
