@@ -497,7 +497,7 @@ In week 2, I created player falling functionality and night time scene. Later i 
 
 ### Week 3
 
-In week 3, I learned how to make light effects with Unity3D. I found sun shafts image effect script in the Unity standard assets. The Sun Shafts image effect simulates the radial light scattering (also known as the “god ray” effect) that arises when a very bright light source is partly obscured.
+In week 3, I learned how to make light effects with Unity3D. I found sun shafts image effect script in the Unity standard assets. The Sun Shafts image effect simulates the radial light scattering (also known as sun shafts, volumetric lights or god rays image effect) that arises when a very bright light source is partly obscured.
 
 **Tasks**
 
