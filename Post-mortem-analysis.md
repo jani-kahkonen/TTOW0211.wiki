@@ -2,21 +2,33 @@
 
 ## 1. Examine first what went right and what went wrong in different game projects.
 
-**Doom 2016**
+**Thief: The Dark Project**
 
-Editors Liked:
+Throughout the life of the project, more than 50 people worked in one way or another on Thief.
 
-* Resurrects the best parts of arena-shooter design
-* "Insanely" fast shooting
-* SnapMap works very well
-* Stupidly fun single player campaign
-* Exploratory platforming
+Problems:
 
-Editors Didn't Like:
+* Task underestimation
+* Low morale
+* Unrealistic schedule
+* Poor documentation
+* Insufficient up-front specification
 
-* Some guns don't sound right
-* Mediocre visuals, especially the art design for Hell
-* Repetitive arenas
+What Went Right:
+
+* Designing data-driven tools
+* Sounds
+* Focus
+* Objectives and difficulty
+* Multiple narrow-purpose scripting solutions
+
+What Went Wrong:
+
+* AI
+* An uncertain renderer
+* Loss of key personnel
+* Undervalued editor
+* Inadequate planning
 
 ## 2. List of 10 Game design process pitfalls
 
