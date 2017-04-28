@@ -1,7 +1,5 @@
 # Post-mortem analysis
 
-## 1. Examine first what went right and what went wrong in different game projects.
-
 ## Thief: The Dark Project
 
 Throughout the life of the project, more than 50 people worked in one way or another on Thief.
