@@ -50,8 +50,8 @@ Programmer.
 ## Game design assignments
 
 * Assignment 1: [Game developers journal](https://github.com/jani-kahkonen/TTOW0211/wiki/Game-Developers-Journal)
-* Assignment 2: 
-* Assignment 3:
+* Assignment 2: [Game evaluation](https://github.com/jani-kahkonen/TTOW0211/wiki/Game-evaluation)
+* Assignment 3: [Post-mortem analysis](https://github.com/jani-kahkonen/TTOW0211/wiki/Post-mortem-analysis)
 * Assignment 4:
 
 ## Lectures
