@@ -2,7 +2,7 @@
 
 ## 1. Examine first what went right and what went wrong in different game projects.
 
-****Doom 2016
+**Doom 2016**
 
 Editors Liked:
 
