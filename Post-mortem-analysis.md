@@ -28,6 +28,8 @@ Throughout the life of the project, more than 50 people worked in one way or ano
 * Undervalued editor
 * Inadequate planning
 
+[Postmortem: Thief: The Dark Project](http://www.gamasutra.com/view/feature/131762/postmortem_thief_the_dark_project.php)
+
 ## Diablo II
 
 Release Date: June 28, 2000.
@@ -58,6 +60,8 @@ Length of Development: 3 years.
 * 3D Studio Max
 * Photoshop
 * Microsoft Developer Studio/Visual Studio and SourceSafe
+
+[Postmortem: Blizzard's Diablo II](http://www.gamasutra.com/view/feature/131533/postmortem_blizzards_diablo_ii.php?page=1)
 
 ## 2. List of 10 Game design process pitfalls
 
