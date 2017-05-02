@@ -47,7 +47,7 @@ Programmer.
 	A Prefab is asset type that allows you to store a GameObject object complete with components and properties.
 	The prefab acts as a template from which you can create new object instances in the scene.
 	
-3. What are some main differences and similarities between Hierarchy and Scene view.
+**3. What are some main differences and similarities between Hierarchy and Scene view.**
 
 	The Hierarchy window contains a list of every GameObject (referred to in this guide as an “object”) in the current Scene.
 	Some of these are direct instances of Asset files (like 3D models), and others are instances of Prefabs, which are custom
@@ -58,19 +58,19 @@ Programmer.
 	scenery, characters, cameras, lights, and all other types of Game Object. Being able to Select, manipulate and modify objects
 	in the Scene View.
 	
-4. While moving a GameObject on scene view, what difference does Global and Local axis have? When would you need to change the axis?
+**4. While moving a GameObject on scene view, what difference does Global and Local axis have? When would you need to change the axis?**
 
 	Global coordinates are world coordinates and local coordinates are object coordinates. Local axes changes when you rotate.
 	
-5. All GameObjects have one default component, what is it?
+**5. All GameObjects have one default component, what is it?**
 
 	By default, all GameObjects automatically have a Transform Component.
 	
-6. How can you make a variable to be adjustable from the Unity Editor in a script?
+**6. How can you make a variable to be adjustable from the Unity Editor in a script?**
 
 	Declare a variable as public.
 
-7. What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?
+**7. What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?**
 
 	Control of an object's position through physics simulation.
 	
@@ -78,7 +78,7 @@ Programmer.
 		var rb = GetComponent.<Rigidbody>();
 	}
 
-8. Find out what does Time.deltaTime do in a script?
+**8. Find out what does Time.deltaTime do in a script?**
 
 	The time in seconds it took to complete the last frame (Read Only).
 
