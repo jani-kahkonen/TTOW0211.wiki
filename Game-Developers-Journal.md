@@ -4,6 +4,7 @@
 
 * Pre-course assignments
   * Pre-course assignment PCA1
+  * Pre-course assignment PCA3
   * Pre-course assignment PCA4
 * Game design assignments
 * Lectures
