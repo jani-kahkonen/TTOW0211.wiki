@@ -96,13 +96,17 @@ Programmer.
 
 #### Game ideas
 
+**Role-playing**
+
+The player start game with a minimal resources, in open-world environment and try complete a series of quests or reaching the conclusion of a storyline. Player explore a game world, while solving puzzles and engaging in tactical combat.
+
 **Survival**
 
-The player start with minimal resources, in a hostile, open-world environment, and require them to collect resources, craft tools, weapons, and shelter, and survive as long as possible.
+The player start game with minimal resources, in a hostile, open-world environment, and require them to collect resources, craft tools, weapons, and shelter, and survive as long as possible.
 
 **Survival horror**
 
-The player start with minimal resources, in a hostile, open-world environment with horror graphics and scary ambience.
+The player start game with minimal resources, in a hostile, open-world environment with horror graphics and scary ambience.
 
 #### Mind maps
 
