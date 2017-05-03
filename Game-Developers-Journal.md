@@ -102,7 +102,7 @@ The player join either the terrorist team or the counter-terrorist team. Each te
 
 **Role-playing**
 
-The player start game with a minimal resources, in open-world environment and try complete a series of quests or reaching the conclusion of a storyline. Player explore a game world, while solving puzzles and engaging in tactical combat.
+The player start game with a minimal resources, in open-world environment and try complete a series of quests or reaching the conclusion of a storyline.
 
 **Survival**
 
