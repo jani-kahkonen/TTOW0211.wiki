@@ -96,6 +96,10 @@ Programmer.
 
 #### Game ideas
 
+**First-person shooter**
+
+The players spawn in an arena and fight each other with a variety of weapons and vehicles found in the map, the player with the most kills at the end of the round wins.
+
 **Third-person shooter**
 
 The player join either the terrorist team or the counter-terrorist team. Each team attempts to complete their mission objective and/or eliminate the opposing team.
