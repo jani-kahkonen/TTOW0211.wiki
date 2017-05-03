@@ -112,9 +112,9 @@ The player is a fictional character that completes a series of quests or reach t
 
 The player start game with minimal resources, in a hostile, open-world environment, and require them to collect resources, craft tools, weapons, and shelter, and survive as long as possible.
 
-**Survival horror**
+**Real-time strategy**
 
-The player start game with minimal resources, in a hostile, open-world environment with horror graphics and scary ambience.
+The player uses resources to build units and defeat an opponent.
 
 #### Mind maps
 
