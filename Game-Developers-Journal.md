@@ -96,6 +96,10 @@ Programmer.
 
 #### Game ideas
 
+**Third-person shooter**
+
+The player join either the terrorist team or the counter-terrorist team. Each team attempts to complete their mission objective and/or eliminate the opposing team.
+
 **Role-playing**
 
 The player start game with a minimal resources, in open-world environment and try complete a series of quests or reaching the conclusion of a storyline. Player explore a game world, while solving puzzles and engaging in tactical combat.
