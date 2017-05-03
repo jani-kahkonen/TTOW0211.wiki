@@ -8,6 +8,11 @@
   * Pre-course assignment PCA3
   * Pre-course assignment PCA4
 * Game design assignments
+  * Assignment 1
+  * Assignment 2
+  * Assignment 3
+  * Assignment 4
+  * Game idea development
 * Lectures
   * Lecture game project experiences
   * Lecture manuscripting, synopsis
@@ -107,6 +112,7 @@ Programmer.
 * Assignment 2: [Game evaluation](https://github.com/jani-kahkonen/TTOW0211/wiki/Game-evaluation)
 * Assignment 3: [Game design document](https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames/wiki/Game-Design-Document)
 * Assignment 4: [Post-mortem analysis](https://github.com/jani-kahkonen/TTOW0211/wiki/Post-mortem-analysis)
+* [Game idea development](https://github.com/jani-kahkonen/TTOW0211/wiki/Game-idea-development)
 
 ## Lectures
 
