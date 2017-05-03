@@ -106,7 +106,7 @@ The player join either the terrorist team or the counter-terrorist team. Each te
 
 **Role-playing**
 
-The player start game with a minimal resources, in open-world environment and try complete a series of quests or reaching the conclusion of a storyline.
+The player is a fictional character that completes a series of quests or reach the conclusion of a storyline in a virtual world.
 
 **Survival**
 
