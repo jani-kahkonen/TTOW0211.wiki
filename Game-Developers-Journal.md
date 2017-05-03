@@ -96,10 +96,13 @@ Programmer.
 
 #### Game ideas
 
-* Third-person role-playing.
-* First-person role-playing.
-* First-person shooter. (survival)
-* Third-person strategy. (survival)
+**Survival**
+
+The player start with minimal resources, in a hostile, open-world environment, and require them to collect resources, craft tools, weapons, and shelter, and survive as long as possible.
+
+**Survival horror**
+
+The player start with minimal resources, in a hostile, open-world environment with horror graphics and scary ambience.
 
 #### Mind maps
 
