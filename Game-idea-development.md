@@ -1,11 +1,11 @@
 # Game idea development
 
-**What is the general flavor of the game? You can make references to other games, movies, books, or any other media if your game contains similar characters, actions, or ideas.**
+**1. What is the general flavor of the game? You can make references to other games, movies, books, or any other media if your game contains similar characters, actions, or ideas.**
 
 * [World of warcraft](https://worldofwarcraft.com/en-us/)
 * [Morrowind](https://elderscrolls.bethesda.net/morrowind/)
 
-**What is the player’s role? Is the player pretending to be someone or something, and if so, what? Is there more than one? - How does the player’s role help to define the gameplay?**
+**2. What is the player’s role? Is the player pretending to be someone or something, and if so, what? Is there more than one? - How does the player’s role help to define the gameplay?**
 
 **Tank**
 
@@ -23,11 +23,11 @@ Every player plays its own, individual role in the team. Understanding your role
 
 [Roles](https://professormmo.wordpress.com/2011/07/03/understanding-team-roles/)
 
-**Does the game have an avatar or other key character? Describe him/her/it.**
+**3. Does the game have an avatar or other key character? Describe him/her/it.**
 
 Some games do not have avatars. These include 1st person games where you cannot see the main character because you are looking out through their eyes.
 
-**What is the nature of the gameplay, in general terms? What kinds of challenges will the player face? What kinds of actions will the player take to overcome them?**
+**4. What is the nature of the gameplay, in general terms? What kinds of challenges will the player face? What kinds of actions will the player take to overcome them?**
 
 Players control a central game character and attain victory by completing a series of quests or reaching the conclusion of a central storyline. Players explore a game world, while solving puzzles and engaging in tactical combat. A key feature of the genre is that characters grow in power and abilities, and characters are typically designed by the player.
 
@@ -43,12 +43,12 @@ Players control a central game character and attain victory by completing a seri
 
 Players are typically rewarded for their efficiency in role playing their virtual character. As the player completes quests and overcome conflicts, his character advances in levels and becomes stronger. Ideally, these actions and interactions should affect the virtual world.
 
-**Does the game fall into an existing genre? If so, which one?**
+**5. Does the game fall into an existing genre? If so, which one?**
 
 * Role-playing game
 * Massively multiplayer online role-playing game
 
-**Why would someone want to play this game? Who is the game’s target audience?**
+**6. Why would someone want to play this game? Who is the game’s target audience?**
 
 **The game should please all four types of players:**
 
@@ -62,13 +62,13 @@ Players are typically rewarded for their efficiency in role playing their virtua
 
 [The 4 types of players](http://studentguru.gr/b/kdokos/archive/2014/12/01/gamer-specimens-the-4-types-of-players)
 
-**What is the game’s setting? Where does it take place?**
+**7. What is the game’s setting? Where does it take place?**
 
 Fantasy game setting in these games is usually a world with a level of technology similar to that of medieval Europe. Fantasy elements include magic and supernatural/mythological creatures, such as dragons, elves, and orcs.
 
 Fictional world which serves as a setting for a role-playing game.
 
-**Will the game be broken into levels? What might be the victory condition for a typical level?**
+**8. Will the game be broken into levels? What might be the victory condition for a typical level?**
 
 Open world design, curiosity is key, says Bethesda's Todd Howard
 
@@ -83,7 +83,7 @@ Open world design, curiosity is key, says Bethesda's Todd Howard
 
 [Victory condition mechanics](https://en.wikipedia.org/wiki/Game_mechanics#Victory_condition_mechanics)
 
-**Does the game have a narrative or story as it goes along? Summarize the plot in a sentence or two.**
+**9. Does the game have a narrative or story as it goes along? Summarize the plot in a sentence or two.**
 
 Role-playing games are form of interactive and collaborative storytelling. Events, characters and narrative structure give a sense of a narrative experience, and the game need not have a strongly-defined storyline. Interactivity plays a crucial role in role-playing games. Whereas a viewer of a television show is a passive observer, a player in a role-playing game makes choices that affect the story.
 
