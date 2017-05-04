@@ -54,6 +54,8 @@ Length of Development: 3 years
 
 **Problems:**
 
+* Schedule
+
 **What Went Right:**
 
 * Cinematics
