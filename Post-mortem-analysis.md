@@ -2,7 +2,13 @@
 
 ## Thief: The Dark Project
 
-Throughout the life of the project, more than 50 people worked in one way or another on Thief.
+Release date: December 1998
+
+Publisher: Eidos Interactive
+
+Full-Time Developers: 19
+
+Length of Development: 2.5 years
 
 **Problems:**
 
@@ -28,17 +34,25 @@ Throughout the life of the project, more than 50 people worked in one way or ano
 * Undervalued editor
 * Inadequate planning
 
+**Software Used:**
+
+* Microsoft Visual C++ 5.0
+* 3D Studio Max
+* Adobe Photoshop
+
 [Postmortem: Thief: The Dark Project](http://www.gamasutra.com/view/feature/131762/postmortem_thief_the_dark_project.php)
 
 ## Diablo II
 
-Release Date: June 28, 2000.
+Release Date: June 28, 2000
 
 Publisher: Blizzard Entertainment
 
 Full-Time Developers: 40
 
-Length of Development: 3 years.
+Length of Development: 3 years
+
+**Problems:**
 
 **What Went Right:**
 
@@ -58,7 +72,7 @@ Length of Development: 3 years.
 **Software Used:**
 
 * 3D Studio Max
-* Photoshop
+* Adobe Photoshop
 * Microsoft Developer Studio/Visual Studio and SourceSafe
 
 [Postmortem: Blizzard's Diablo II](http://www.gamasutra.com/view/feature/131533/postmortem_blizzards_diablo_ii.php?page=1)
