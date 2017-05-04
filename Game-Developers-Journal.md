@@ -19,6 +19,7 @@
   * Lecture game design & post-mortem analysis
   * Lecture commercial game production
   * Lecture game graphics
+  * Lecture game graphics
   * Lecture game project execution
 * Project
   * Week 1
@@ -265,6 +266,12 @@ Traditional setup has lead programmer, lead artist etc...
 **Level of detail**
 
 * More low-detail versions of the object can be used when it's seen further away.
+
+### Lecture game graphics
+
+**Lecture: Game Graphics**
+
+**Lecturer: Mikko Tyni**
 
 #### Modeling techniques
 
