@@ -118,8 +118,8 @@ The player uses resources to build units and defeat an opponent.
 
 #### Mind maps
 
-* [Map_01](http://student.labranet.jamk.fi/~H9575/Game%20development/Zk8AJ7Uf.png)
-* [Map_02](http://student.labranet.jamk.fi/~H9575/Game%20development/UHT038_j.png)
+* [Role-playing](http://student.labranet.jamk.fi/~H9575/Game%20development/role-playing.png)
+* [Survival](http://student.labranet.jamk.fi/~H9575/Game%20development/survival.png)
 
 ## Game design assignments
 
